@@ -1,0 +1,123 @@
+
+
+:root {
+   --grey-400: hsl(212, 6%, 44%);
+   --grey-500: hsl(234, 12%, 34%);
+}
+
+.entry-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-alignment {
+    width: 20%;
+    height: auto;
+    align-self: flex-end;
+    padding-right: 1.5rem;
+}
+
+.header-content {
+    text-align: center;
+}
+
+.header-description {
+    max-width: 32ch;
+    color: var(--grey-400);
+    margin-bottom: 3rem;
+    font-weight: 400;
+}
+
+.header-heading {
+    font-size: 1.6rem;
+    margin-top: 0;
+    color: var(--grey-500);
+    font-weight: 600;
+}
+
+.header-introduction {
+    color: var(--grey-400);
+    font-weight: 200;
+    font-size: 1.6rem;
+    margin-bottom: 0;
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    font-family: "Poppins", sans-serif;
+    
+}
+
+.supervisor-content {
+   border-top: 4px solid hsl(180, 62%, 55%);
+}
+
+.builder-content {
+    border-top: 4px solid hsl(0, 78%, 62%);
+}
+
+.karma-content {
+    border-top: 4px solid hsl(34, 97%, 64%);
+}
+
+.calculator-content {
+    border-top: 4px solid hsl(212, 86%, 64%);
+}
+
+.sections-content {
+    background-color: #fff;
+    border-radius: 5px;
+    padding-left: 2rem;
+    max-width: 320px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2rem;
+    padding-bottom: 2.5rem;
+    box-shadow: 0 22px 34px rgba(0, 0, 0, 0.12);
+}
+
+.sections-headings {
+    color: var(--grey-500);
+    margin-bottom: 0.5rem;
+}
+
+.sections-paragraphs {
+    color: var(--grey-400);
+    margin-top: 0;
+    padding-right: 1rem;
+}
+
+@media (min-width: 768px) {
+    .desktop-version-cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, auto);
+        gap: 2rem;
+    }
+    .supervisor-content {
+        grid-column: 1;
+        grid-row: span 2;
+        align-self: center;
+    }
+    .builder-content {
+        grid-column: 2;
+        grid-row: 1;
+    }
+    .karma-content {
+        grid-column: 2;
+        grid-row: 2;
+    }
+    .calculator-content {
+        grid-column: 3;
+        grid-row: span 2;
+        align-self: center;
+    }
+    .header-description {
+        max-width: 55ch;
+    }
+}
